@@ -1,6 +1,6 @@
-### Attendees
+Attendees:
 
-### Discussion
+
 
 | Topic | Who | Notes/Links |
 | - | - | - | 
